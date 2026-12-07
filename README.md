@@ -3,7 +3,7 @@
 
 An empirical data science project examining how FTSE-listed UK Real Estate Investment Trusts (REITs) across **Office & Mixed-Use** (`LAND.L`, `BLND.L`, `DLN.L`), **Logistics & Industrial** (`SGRO.L`, `BBOX.L`), and **Student Accommodation** (`UTG.L`) responded to Bank of England monetary policy regimes, 10-year Gilt yield shocks, and UK CPI inflation between February 2021 and September 2026.
 
-* **Live Interactive R Shiny Dashboard:** [https://shinyapps.io](https://shinyapps.io)
+* **Live Interactive R Shiny Dashboard:** https://samiirayusuf.shinyapps.io/uk-reit-rate-explorer/
 * **Full Empirical Research Note & References:** [`RESEARCH_NOTE.md`](RESEARCH_NOTE.md)
 
 ## Key Empirical Findings
